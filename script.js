@@ -74,12 +74,11 @@ const translations = {
       quantumAria: "Quantum",
       quantumTitle: "QUANTUM",
       quantumSubtitle: "ЛУЧШИЙ ВАРИАНТ ОБУЧЕНИЯ",
-      quantumBullet1: "Обучение торговле по SK SYSTEM — от понимания логики рынка до самостоятельного анализа и поиска торговых сетапов",
+      quantumBullet1: "Обучение SK SYSTEM: логика анализа, работа с ликвидностью, построение сценариев и поиск точек входа",
       quantumBullet2: "2–3 лайв-созвона в неделю",
       quantumBullet3: "Разбор ваших тейков и стопов",
       quantumBullet4: "Утренняя лайв-торговля Frankfurt/London вместе с вами",
-      quantumBullet5: "Разбор итогов в конце недели",
-      quantumBullet6: "Детальное изучение SK SYSTEM: логика анализа, работа с ликвидностью, построение сценариев и поиск точек входа"
+      quantumBullet5: "Разбор итогов в конце недели"
     },
     chat: {
       sectionAria: "Детали: Закрытый чат",
@@ -256,12 +255,11 @@ const translations = {
       quantumAria: "Quantum",
       quantumTitle: "QUANTUM",
       quantumSubtitle: "НАЙКРАЩИЙ ВАРІАНТ НАВЧАННЯ",
-      quantumBullet1: "Навчання торгівлі за SK SYSTEM — від розуміння логіки ринку до самостійного аналізу та пошуку торгових сетапів",
+      quantumBullet1: "Навчання SK SYSTEM: логіка аналізу, робота з ліквідністю, побудова сценаріїв і пошук точок входу",
       quantumBullet2: "2–3 лайв-дзвінки на тиждень",
       quantumBullet3: "Розбір ваших тейків і стопів",
       quantumBullet4: "Ранкова лайв-торгівля Frankfurt/London разом із вами",
-      quantumBullet5: "Розбір підсумків наприкінці тижня",
-      quantumBullet6: "Детальне вивчення SK SYSTEM: логіка аналізу, робота з ліквідністю, побудова сценаріїв і пошук точок входу"
+      quantumBullet5: "Розбір підсумків наприкінці тижня"
     },
     chat: {
       sectionAria: "Деталі: Закритий чат",
@@ -438,12 +436,11 @@ const translations = {
       quantumAria: "Quantum",
       quantumTitle: "QUANTUM",
       quantumSubtitle: "THE BEST LEARNING OPTION",
-      quantumBullet1: "Trading education on SK SYSTEM — from understanding market logic to independent analysis and finding trade setups",
+      quantumBullet1: "Training in SK SYSTEM: analysis logic, working with liquidity, building scenarios and finding entry points",
       quantumBullet2: "2–3 live calls per week",
       quantumBullet3: "Review of your takes and stops",
       quantumBullet4: "Morning live Frankfurt/London trading together with you",
-      quantumBullet5: "Weekly wrap-up review",
-      quantumBullet6: "In-depth study of SK SYSTEM: analysis logic, working with liquidity, building scenarios and finding entry points"
+      quantumBullet5: "Weekly wrap-up review"
     },
     chat: {
       sectionAria: "Details: Private chat",
